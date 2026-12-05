@@ -4,7 +4,7 @@
   
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="theme-color" content="#132823"><link rel="icon" href="data:,"><title>Snowglobe</title>
-  <script type="module" crossorigin src="/Snowglobe/assets/globe-DFB-xa3g.js"></script>
+  <script type="module" crossorigin src="/Snowglobe/assets/globe-B9sYQJqe.js"></script>
   <link rel="stylesheet" crossorigin href="/Snowglobe/assets/globe-DCcKenjQ.css">
 </head>
 <body data-light="night">
@@ -54,10 +54,12 @@
 </dialog>
 <dialog id="photo-sheet" aria-labelledby="photo-title"><div class="dialog-head"><h2 id="photo-title" data-i="photo">拍照</h2><button id="photo-close" data-label="closePhoto">×</button></div>
   <div id="photo-frame"></div>
+  <div class="adjust" id="photo-moves"><label for="photo-action" data-i="actions">角色动作</label><select id="photo-action"><option value="" data-i="keepAction">保持当前动作</option></select><button id="photo-replay" data-i="replayAction" hidden>重播</button><label><input id="photo-freeze" type="checkbox"> <span data-i="freezeFrame">定格当前帧</span></label></div>
   <div class="adjust"><select id="ratio" data-label="ratio"><option value="current" data-i="originalRatio"></option><option value="portrait">9:16</option><option value="square">1:1</option></select>
+  <label><input id="transparent-photo" type="checkbox"> <span data-i="transparentPhoto">透明背景</span></label>
   <button id="shutter" data-i="shoot">拍摄</button><button id="download" data-i="download" hidden></button><button id="share-photo" data-i="share" hidden></button></div>
   <p id="photo-status" role="status"></p><img id="photo-result" hidden alt="PNG"></dialog>
 <dialog id="action-sheet"><div class="dialog-head"><h2 data-i="actions">角色动作</h2><button id="actions-close" data-label="closeActions">×</button></div>
   <p id="action-state" role="status"></p><div class="adjust" id="action-list"></div>
-</dialog>
+</dialog>
 </body></html>
